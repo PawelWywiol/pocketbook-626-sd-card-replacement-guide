@@ -1,0 +1,1 @@
+# pocketbook-626-sd-card-replacement-guide
